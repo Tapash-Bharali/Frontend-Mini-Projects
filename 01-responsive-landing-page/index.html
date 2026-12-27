@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowSync - Smart Team Workflow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Flow<span>Sync</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#cta" class="btn-nav">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Organize Your Work, <span>Deliver Faster.</span></h1>
+        <p>FlowSync helps teams plan projects, track daily progress, and hit every deadline without messy spreadsheets or endless chats.</p>
+        <div class="hero-buttons">
+          <a href="#cta" class="btn btn-primary">Start Free Trial</a>
+          <a href="#features" class="btn btn-secondary">Explore Features</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="mock-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="mock-body">
+          <h3>Today's Sprint</h3>
+          <div class="mock-task"><span>Design Landing Page</span><span class="badge done">Done</span></div>
+          <div class="mock-task"><span>Responsive CSS Grid</span><span class="badge progress">In Progress</span></div>
+          <div class="mock-task"><span>Mobile Testing</span><span class="badge pending">Pending</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title">Everything You Need to Stay Productive</h2>
+      <p class="section-subtitle">Simple tools designed for fast-moving teams and students.</p>
+      
+      <div class="feature-grid">
+        <div class="card">
+          <div class="icon">&#9889;</div>
+          <h3>Real-Time Sync</h3>
+          <p>Updates appear instantly across your team so everyone stays on the exact same page.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#128241;</div>
+          <h3>Mobile Ready</h3>
+          <p>Check tasks, update statuses, and review progress smoothly from your phone or laptop.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#128202;</div>
+          <h3>Clear Progress</h3>
+          <p>Visual task tracking makes it easy to spot bottlenecks before deadlines arrive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container about-content">
+      <h2>Built for Simplicity</h2>
+      <p>Most project management tools take weeks to learn. FlowSync strips away the clutter so you can set up a workspace in under two minutes and focus on building what matters.</p>
+    </div>
+  </section>
+
+  <section id="cta" class="cta">
+    <div class="container cta-box">
+      <h2>Ready to Streamline Your Workflow?</h2>
+      <p>Join thousands of teams already shipping projects faster with FlowSync.</p>
+      <a href="#" class="btn btn-light">Create Free Account</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 FlowSync. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
